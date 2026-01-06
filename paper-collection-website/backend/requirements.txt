@@ -1,0 +1,29 @@
+# Core Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Database
+sqlalchemy[asyncio]==2.0.23
+asyncpg==0.29.0
+alembic==1.12.1
+
+# HTTP Client
+httpx==0.25.2
+
+# XML Parsing (for arXiv RSS)
+feedparser==6.0.10
+
+# Background Tasks
+apscheduler==3.10.4
+
+# Utilities
+python-dateutil==2.8.2
+python-dotenv==1.0.0
+
+# CORS
+fastapi-cors==0.0.6
+
+# Logging
+structlog==23.2.0
